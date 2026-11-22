@@ -1,0 +1,74 @@
+{
+  "path": "D:\\youtubeclaude\\scripts_out\\hitler-family-after-war\\hitler-family-after-war_script_en.txt",
+  "sha256": "cc767c730a23f288064ffd5b226a563e9c63477f25a97e970290681761322ee5",
+  "utf8_bytes": 34941,
+  "words": 6082,
+  "characters_logical": 34934,
+  "characters_as_decoded": 34934,
+  "paragraphs": 137,
+  "sentences_approximate": 488,
+  "reading_rate_wpm": 160,
+  "estimated_minutes": 38.01,
+  "long_sentences_review": [
+    {
+      "words": 33,
+      "preview": "By December, the drive had stalled at the gates of Moscow, and the Red Army's counter-attack sent whole German formations reeling back through deep snow and savage frost, abandonin"
+    },
+    {
+      "words": 33,
+      "preview": "Decades on, he summed up the family's luck with its famous relative for an Austrian magazine: never grand enough for him while he lived, yet close enough to be punished after he di"
+    },
+    {
+      "words": 33,
+      "preview": "Then and afterwards, she insisted that she could not believe her brother had been responsible for the crimes, and she repeated it in 1959 in her one filmed interview, made for Brit"
+    },
+    {
+      "words": 33,
+      "preview": "When it lapsed at the end of 2015, Munich's Institute for Contemporary History brought out a critical edition roughly a week later, with around three and a half thousand footnotes "
+    },
+    {
+      "words": 36,
+      "preview": "The family had lived in Braunau for just a few months after Adolf was born, yet for over a hundred years the building drew visitors, some to mourn the victims, others to leave flow"
+    },
+    {
+      "words": 33,
+      "preview": "In 2001, the British journalist David Gardner found them for a book, reported that none of them had children, and claimed that the brothers had agreed among themselves to let the b"
+    },
+    {
+      "words": 34,
+      "preview": "They still debate the identity of Alois's father, whether Döllersheim was cleared on purpose, how much Paula and Angela knew, and how far any family can be held responsible for one"
+    }
+  ],
+  "identical_paragraphs_review": [],
+  "mechanical_warnings": [],
+  "method": "Unicode word tokens with internal apostrophes/hyphens; logical chars normalize CRLF/CR to LF; includes spaces/newlines; sentence splitting approximate",
+  "limits": "No history/source/semantic repetition/TTS-quality verification; review warnings in context; duration is an estimate, not measured audio",
+  "length_contract": {
+    "unit": "words",
+    "target": 5794,
+    "minimum": 5505,
+    "maximum": 6083,
+    "actual": 6082,
+    "pass": true
+  },
+  "tagged_check": {
+    "matches_clean_text": true,
+    "first_mismatch_word_index": null,
+    "clean_context": null,
+    "tagged_context": null,
+    "untagged_paragraphs": [],
+    "words_by_speaker": {
+      "NARRATOR": 5632,
+      "HOST_B": 119,
+      "HOST_A": 270,
+      "WILLIAM PATRICK HITLER": 15,
+      "PAULA HITLER": 46
+    },
+    "dialogue_words_by_kind": {
+      "HOST/UNLABELLED": 389,
+      "QUOTE": 61
+    },
+    "dialogue_share": 0.074,
+    "dialogue_share_review": false
+  }
+}

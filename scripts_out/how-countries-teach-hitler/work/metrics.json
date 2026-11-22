@@ -1,0 +1,82 @@
+{
+  "path": "D:\\youtubeclaude\\scripts_out\\how-countries-teach-hitler\\how-countries-teach-hitler_script_en.txt",
+  "sha256": "8203db4906ddf649425f99f28294ae1231b5f80d07d203fdc3418966126046e8",
+  "utf8_bytes": 21056,
+  "words": 3490,
+  "characters_logical": 21046,
+  "characters_as_decoded": 21046,
+  "paragraphs": 86,
+  "sentences_approximate": 252,
+  "reading_rate_wpm": 160,
+  "estimated_minutes": 21.81,
+  "long_sentences_review": [
+    {
+      "words": 32,
+      "preview": "Schooling is run by the sixteen federal states, not by Berlin, but every one of them treats the Nazi period and the Holocaust as core material, usually for pupils in their mid-teen"
+    },
+    {
+      "words": 33,
+      "preview": "Once that expired at the end of 2015, Munich's Institute for Contemporary History released a critical edition: almost two thousand pages, some three and a half thousand annotations"
+    },
+    {
+      "words": 39,
+      "preview": "Today, Austrian pupils learn about the Holocaust in their early teens, and since the 2023 to 2024 school year, the state has helped pay for eighth-graders to visit the former Mauth"
+    },
+    {
+      "words": 31,
+      "preview": "Polish lessons keep both invaders in the same frame: Katyń, where Stalin's NKVD shot thousands of captured Polish officers in 1940, and Auschwitz-Birkenau, the German camp complex "
+    },
+    {
+      "words": 35,
+      "preview": "On the 10th of July, 1941, in the small town of Jedwabne, local Poles killed at least three hundred and forty of their Jewish neighbours, a figure established by Poland's own Insti"
+    },
+    {
+      "words": 35,
+      "preview": "In 2016, a blogger from Perm, Vladimir Luzgin, was convicted for reposting a text which said that Germany and the Soviet Union had both invaded Poland in 1939, and Russia's Supreme"
+    },
+    {
+      "words": 31,
+      "preview": "When they asked again in 2025, the share naming Hitler alone had fallen to around a third, but Hitler alone or Hitler with the Nazis was still the most common answer."
+    },
+    {
+      "words": 41,
+      "preview": "In 1982, an uproar over whether textbooks said Japan had \"invaded\" China or merely \"advanced\" into it ended with Tokyo pledging to consider the views of neighbouring countries, eve"
+    },
+    {
+      "words": 31,
+      "preview": "In a survey of eight countries for the Claims Conference, released in 2025, most adults in every country said that Hitler and high-ranking Nazis committed most of the crimes agains"
+    }
+  ],
+  "identical_paragraphs_review": [],
+  "mechanical_warnings": [],
+  "method": "Unicode word tokens with internal apostrophes/hyphens; logical chars normalize CRLF/CR to LF; includes spaces/newlines; sentence splitting approximate",
+  "limits": "No history/source/semantic repetition/TTS-quality verification; review warnings in context; duration is an estimate, not measured audio",
+  "length_contract": {
+    "unit": "words",
+    "target": 3400,
+    "minimum": 3230,
+    "maximum": 3570,
+    "actual": 3490,
+    "pass": true
+  },
+  "tagged_check": {
+    "matches_clean_text": true,
+    "first_mismatch_word_index": null,
+    "clean_context": null,
+    "tagged_context": null,
+    "untagged_paragraphs": [],
+    "words_by_speaker": {
+      "NARRATOR": 2982,
+      "HOST_B": 69,
+      "HOST_A": 368,
+      "VRANITZKY": 41,
+      "NCERT TEXTBOOK": 30
+    },
+    "dialogue_words_by_kind": {
+      "HOST/UNLABELLED": 437,
+      "QUOTE": 71
+    },
+    "dialogue_share": 0.146,
+    "dialogue_share_review": false
+  }
+}

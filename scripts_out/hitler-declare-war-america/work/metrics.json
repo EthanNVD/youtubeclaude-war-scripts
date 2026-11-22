@@ -1,0 +1,136 @@
+{
+  "path": "D:\\youtubeclaude\\scripts_out\\hitler-declare-war-america\\hitler-declare-war-america_script_en.txt",
+  "sha256": "28730e8769f93c487977d8c317ff023d1463e56a7c9cc192cbf96fa5a20a73c0",
+  "utf8_bytes": 39269,
+  "words": 6597,
+  "characters_logical": 39254,
+  "characters_as_decoded": 39254,
+  "paragraphs": 164,
+  "sentences_approximate": 514,
+  "reading_rate_wpm": 160,
+  "estimated_minutes": 41.23,
+  "long_sentences_review": [
+    {
+      "words": 39,
+      "preview": "\"F.D.R.'s War Plans!\", it reads, and beneath the banner lies Washington's best-kept secret: ten million men under arms, five million of them sent abroad, and a land campaign to sma"
+    },
+    {
+      "words": 37,
+      "preview": "On tonight's list: a treaty with a hole in it, a destroyer that stalked a submarine through a long afternoon before anyone opened fire, a promise recorded two different ways, and a"
+    },
+    {
+      "words": 31,
+      "preview": "Yesterday, December 7th, 1941, a date which will live in infamy, the United States of America was suddenly and deliberately attacked by naval and air forces of the Empire of Japan."
+    },
+    {
+      "words": 33,
+      "preview": "That night, Roosevelt took to the airwaves, and he made a revealing remark: whatever the diplomatic formalities, he told his listeners, Germany and Italy already regarded themselve"
+    },
+    {
+      "words": 45,
+      "preview": "He reeled off every American provocation he could muster, held Roosevelt personally responsible for the war, larded the whole thing with antisemitic conspiracy fantasies about the "
+    },
+    {
+      "words": 43,
+      "preview": "By the end of the war, roughly fifty billion dollars of American aid had been shipped abroad, around thirty-one billion of it to Britain and some eleven billion to the Soviet Union"
+    },
+    {
+      "words": 36,
+      "preview": "Roughly a week after the seizure, Congress cleared the way for armed American merchantmen to sail right into the combat zones, by a House margin of just two hundred and twelve to o"
+    },
+    {
+      "words": 42,
+      "preview": "Back in November 1940, Admiral Harold Stark, head of the navy, had argued in a memorandum that a two-ocean war should be fought Germany-first, and early in 1941 American and Britis"
+    },
+    {
+      "words": 42,
+      "preview": "Privately, the navy's planners went over it line by line, and by one account they reached a sober verdict: no serious American offensive could come before the middle of 1943, so Ge"
+    },
+    {
+      "words": 43,
+      "preview": "The repeal of America's neutrality laws in November convinced Hitler that war would come no matter what he did, and if war was coming anyway, he reasoned, better to start it on his"
+    },
+    {
+      "words": 36,
+      "preview": "For the first time since the war began, a whole German army group was falling back, and in the weeks that followed it would lose between a hundred and two hundred and fifty kilomet"
+    },
+    {
+      "words": 38,
+      "preview": "Ian Kershaw interprets the declaration as a move made from weakness, not strength: as the reports from the East grew darker, a bold stroke would prove to Germans and to the world t"
+    },
+    {
+      "words": 37,
+      "preview": "Churchill reached Washington just before Christmas, and over three weeks of meetings, the two leaders and their chiefs of staff reaffirmed Germany first, in a country which, a fort"
+    },
+    {
+      "words": 31,
+      "preview": "From January to August 1942, U-boats destroyed more than six hundred vessels off North America and in the Caribbean, over three million tons of shipping, and lost twenty-two boats "
+    },
+    {
+      "words": 36,
+      "preview": "By May 1943, Dönitz was forced to withdraw his wolf packs from the North Atlantic, and new American hulls were by then sliding down the slipways quicker than the U-boats could send"
+    },
+    {
+      "words": 44,
+      "preview": "In January 1943, the heavy bombers of the US Army Air Forces hit Germany itself for the first time, and that summer they made a long, costly, low-level attack on the refineries at "
+    },
+    {
+      "words": 31,
+      "preview": "A third scenario has Hitler biding his time: letting the Pacific drain American strength over the winter, then choosing his own hour in the spring, once he has tried Moscow again."
+    },
+    {
+      "words": 33,
+      "preview": "In the defence's column: by the autumn of 1941, the two navies were trading shots at sea, the US Army had a written scheme for Germany's defeat, and the President wanted Hitler gon"
+    },
+    {
+      "words": 35,
+      "preview": "In the language of our accountant: if Tooze is correct, Germany's whole war was a contest against American wealth, and on that Thursday in Berlin, Hitler stopped running and opened"
+    }
+  ],
+  "identical_paragraphs_review": [],
+  "mechanical_warnings": [],
+  "method": "Unicode word tokens with internal apostrophes/hyphens; logical chars normalize CRLF/CR to LF; includes spaces/newlines; sentence splitting approximate",
+  "limits": "No history/source/semantic repetition/TTS-quality verification; review warnings in context; duration is an estimate, not measured audio",
+  "length_contract": {
+    "unit": "words",
+    "target": 6323,
+    "minimum": 6007,
+    "maximum": 6639,
+    "actual": 6597,
+    "pass": true
+  },
+  "tagged_check": {
+    "matches_clean_text": true,
+    "first_mismatch_word_index": null,
+    "clean_context": null,
+    "tagged_context": null,
+    "untagged_paragraphs": [],
+    "words_by_speaker": {
+      "NARRATOR": 5602,
+      "JUDGE": 190,
+      "PROSECUTOR": 242,
+      "DEFENDER": 214,
+      "ROOSEVELT": 77,
+      "CHURCHILL": 20,
+      "TRIBUNE EDITOR": 11,
+      "MCCORMICK": 10,
+      "HITLER": 86,
+      "RIBBENTROP": 43,
+      "OSHIMA": 10,
+      "GOEBBELS": 26,
+      "ADVISER": 15,
+      "DÖNITZ": 18,
+      "STAFF OFFICER": 13,
+      "JODL": 14,
+      "WARLIMONT": 6
+    },
+    "dialogue_words_by_kind": {
+      "HOST/UNLABELLED": 646,
+      "QUOTE": 161,
+      "REPORTED": 63,
+      "DRAMATIZED": 125
+    },
+    "dialogue_share": 0.151,
+    "dialogue_share_review": true
+  }
+}

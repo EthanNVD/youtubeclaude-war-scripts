@@ -1,0 +1,117 @@
+{
+  "path": "D:\\youtubeclaude\\scripts_out\\germany-defeat-ranked\\germany-defeat-ranked_script_en.txt",
+  "sha256": "d12349c11a0b5d53c8f3344b628bcdb429ff2b0ab02ed6706ba5cec3591a76ba",
+  "utf8_bytes": 37384,
+  "words": 6315,
+  "characters_logical": 37377,
+  "characters_as_decoded": 37377,
+  "paragraphs": 138,
+  "sentences_approximate": 504,
+  "reading_rate_wpm": 160,
+  "estimated_minutes": 39.47,
+  "long_sentences_review": [
+    {
+      "words": 35,
+      "preview": "It put the least-equipped armies on the most stretched sectors of the front, left them short of guns able to knock out a T-34, and afterwards wrote them up as the reason the front "
+    },
+    {
+      "words": 34,
+      "preview": "On the 26th and 27th of July, 1939, five weeks before their own country was invaded, the Poles met British and French intelligence officers in a forest near Warsaw and handed over "
+    },
+    {
+      "words": 41,
+      "preview": "In February 1942, the German navy added a fourth rotor to the Enigma machines used by its Atlantic U-boats, and for about ten months Bletchley could not read their traffic, during "
+    },
+    {
+      "words": 38,
+      "preview": "To keep it, Allied commanders sometimes let a chance go by, and many attacks based on decrypts were disguised, for instance by sending a spotter plane over the target first so the "
+    },
+    {
+      "words": 31,
+      "preview": "In his memoirs, he describes Hitler asking whether he imagined that Frederick the Great's grenadiers had been eager to die, and telling him that soldiers must be asked to sacrifice"
+    },
+    {
+      "words": 32,
+      "preview": "The record of that meeting concluded that the war could only be continued if the whole army was fed from Russia, and that, as a result, millions of people would undoubtedly starve."
+    },
+    {
+      "words": 32,
+      "preview": "Among the scientists who fled Nazi Germany or its laws were Albert Einstein and Leó Szilárd, whose warning letter to President Roosevelt in 1939 helped set the American atomic prog"
+    },
+    {
+      "words": 32,
+      "preview": "As for the old picture of a decent, professional army fighting a clean war while the SS committed the crimes, German historians took it apart decades ago, using the army's own file"
+    },
+    {
+      "words": 37,
+      "preview": "A recurring grievance in the generals' books is that Hitler kept pulling the army off course towards grain, coal and oil, when the right answer, they said, was to smash the Red Arm"
+    },
+    {
+      "words": 31,
+      "preview": "Critics of O'Brien point out that somebody still had to occupy the ground and break the Wehrmacht itself, and that most of that breaking happened on the other side of Europe."
+    },
+    {
+      "words": 44,
+      "preview": "Where he could assign them to a theatre, the pattern up to the end of 1944 is lopsided: about two point seven million in the East, a few hundred thousand in the West, and only a sm"
+    },
+    {
+      "words": 36,
+      "preview": "In the summer of 1944, Operation Bagration went further: the Soviets misled German intelligence about the location of their main effort, then tore Army Group Centre apart, destroyi"
+    },
+    {
+      "words": 36,
+      "preview": "In early August 1944, while British and American troops were still breaking out of the Normandy beachhead, Churchill reported to the House of Commons on the war and gave credit whe"
+    },
+    {
+      "words": 31,
+      "preview": "Within half a year, a single country had taken on the biggest army in Europe, the biggest industrial economy on Earth and the biggest empire in history at the same time."
+    },
+    {
+      "words": 32,
+      "preview": "Richard Overy, in \"Why the Allies Won\", insists nothing was predetermined: in 1942 the Allies still had to master modern war and turn raw materials into victories, and they could h"
+    },
+    {
+      "words": 38,
+      "preview": "The explanation in the evidence had been sitting in the numbers since the summer of 1939, when Hitler told his own commanders that Germany could not hold out more than a few years,"
+    }
+  ],
+  "identical_paragraphs_review": [
+    {
+      "occurrences": 8,
+      "preview": "write-up?"
+    }
+  ],
+  "mechanical_warnings": [],
+  "method": "Unicode word tokens with internal apostrophes/hyphens; logical chars normalize CRLF/CR to LF; includes spaces/newlines; sentence splitting approximate",
+  "limits": "No history/source/semantic repetition/TTS-quality verification; review warnings in context; duration is an estimate, not measured audio",
+  "length_contract": {
+    "unit": "words",
+    "target": 6050,
+    "minimum": 5748,
+    "maximum": 6352,
+    "actual": 6315,
+    "pass": true
+  },
+  "tagged_check": {
+    "matches_clean_text": true,
+    "first_mismatch_word_index": null,
+    "clean_context": null,
+    "tagged_context": null,
+    "untagged_paragraphs": [],
+    "words_by_speaker": {
+      "NARRATOR": 5669,
+      "HOST_B": 167,
+      "HOST_A": 399,
+      "HITLER": 24,
+      "HALDER": 20,
+      "SPEER": 16,
+      "CHURCHILL": 20
+    },
+    "dialogue_words_by_kind": {
+      "HOST/UNLABELLED": 566,
+      "QUOTE": 80
+    },
+    "dialogue_share": 0.102,
+    "dialogue_share_review": false
+  }
+}
